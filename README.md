@@ -62,6 +62,26 @@ An ongoing data analytics project exploring global electric vehicle sales, marke
 
 [View Project Repository →](https://github.com/iamniteshdubey0/EV-Market-Analysis-SQL)
 
+### 👥 [Employee & Project Data Analysis | Python](https://github.com/iamniteshdubey0/Employee-Project-Analysis-Python)
+
+An HR and project analytics case study focused on data cleaning, employee performance, project costs and incentive calculations.
+
+**Tools:** Python, Pandas, NumPy, Jupyter Notebook
+
+**Key Highlights:**
+- Analyzed 14 projects across 5 employees.
+- Integrated 3 datasets using Pandas.
+- Resolved missing project costs using running average imputation.
+- Analyzed project completion, failure rates and employee incentives.
+- Calculated total project costs of 26.39 million.
+- Automated bonus calculations and designation-level adjustments.
+- Exported processed datasets for further reporting.
+
+**Project Status:** 🟢 Completed
+
+[View Project Repository](https://github.com/iamniteshdubey0/Employee-Project-Analysis-Python)
+
+
 
 ## 💼 Professional Experience
 
