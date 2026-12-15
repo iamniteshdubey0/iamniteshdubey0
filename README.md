@@ -43,6 +43,26 @@ I enjoy working with data, identifying patterns, solving business problems, and 
 - Descriptive and Inferential Statistics
 - Business Problem Solving
 
+## 📂 Featured Projects
+
+### 🚗 [EV Market Analysis | MySQL & Python](https://github.com/iamniteshdubey0/EV-Market-Analysis-SQL)
+
+An ongoing data analytics project exploring global electric vehicle sales, market growth and country-wise EV adoption.
+
+**Tools:** MySQL, Python, Pandas, NumPy, Jupyter Notebook
+
+**Key Highlights:**
+- Analyzed 49,360 records covering global EV trends.
+- Performed data cleaning, preprocessing and exploratory data analysis.
+- Used CTEs, window functions and aggregate functions to analyze market performance.
+- Identified global EV sales growth from 50,637 to 32.94 million vehicles between 2010 and 2025.
+- Calculated a CAGR of 54.01%.
+
+**Project Status:** 🟡 In Progress
+
+[View Project Repository →](https://github.com/iamniteshdubey0/EV-Market-Analysis-SQL)
+
+
 ## 💼 Professional Experience
 
 **Customer Relationship Manager | Mitra S.K Pvt Ltd**
